@@ -1,0 +1,20 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.dark-mode{
+    /* background-color: #55baf8cd; */
+    background-color: hsl(218, 49%, 13%);
+    /* text-align: center; */
+    color: #ffffff;
+}
+.toggle-theme{
+    outline: none;
+    border: none;
+    padding:0.8rem 1rem;
+    background-color: hsl(219, 100%, 50%);
+    cursor: pointer;
+}
+.toggle-theme:hover{
+    background-color: hsl(219, 100%, 60%);
+}
